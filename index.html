@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Fitness for Freedom</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <h1>Fitness for Freedom</h1>
+    <p>Click a muscle group to reveal fitness advice</p>
+  </header>
+
+  <main>
+    <div class="muscle-list">
+      <button onclick="showExercises('shoulders')">Shoulders</button>
+      <button onclick="showExercises('triceps')">Triceps</button>
+      <button onclick="showExercises('back')">Back</button>
+      <button onclick="showExercises('legs')">Legs</button>
+      <button onclick="showExercises('chest')">Chest</button>
+      <button onclick="showExercises('biceps')">Biceps</button>
+    </div>
+
+    <div class="exercise-section">
+      <div id="triceps" class="exercise-box">
+        <h2>Triceps Exercises</h2>
+        <img src="Images/Overhead tricep.jpg"" alt="Triceps Long Head">
+        <p>Take a step foward and focus on form</p>
+        <img src="Images/Tricep pushdown.jpg" alt="Tricep Lateral Head">
+        <p>Put your head towards the machine and push all the way down</p>
+      </div>
+
+    <div class="exercise-section">
+      <div id="shoulders" class="exercise-box">
+        <h2> Shoulder Exercises</h2>
+      <img src="Images/Shoulder press smith machine.webp" alt="Front Delt">
+      <p> Go heavy, aim for 6-8 reps</p>
+      <img src="Images/Lateral dumbell.webp" alt="Rear Delt"> 
+      <p>Dont go to heavy. Do it slow and controlled</p>
+    </div>
+
+      <div id="back" class="exercise-box">
+        <h2>Back Exercises</h2>
+        <img src="Images/Lat Pulldown.webp" alt="Traps">
+        <p>Pull the bar towards your chest.</p>
+        <img src="Images/Cable seated row.webp" alt="Lats">
+        <p>Pull back and then stretch your back when returning</p>
+      </div>
+
+      <div id="legs" class="exercise-box">
+        <h2>Leg Exercises</h2>
+        <img src="Images/Leg extenstion.webp" alt="Quad">
+        <p>Do high reps and go to failure.</p>
+        <img src="Images/Standind Calf.webp" alt="Calves">
+        <p>The strech is the most important part. Try keep constant tension</p>
+      </div>
+
+      <div id="chest" class="exercise-box">
+        <h2>Chest Exercises</h2>
+        <img src="Images/Chest fly.jpg" alt="Upper Chest">
+        <p>Focus on the form. Dont go to far back in the stretch.</p>
+        <img src="Images/Incline dumbell press.jpg" alt="Lower chest">
+        <p>Tuck your arms in a little bit. Dont have your arms 90 degrees</p>
+      </div>
+
+      <div id="biceps" class="exercise-box">
+        <h2>Biceps Exercises</h2>
+        <img src="Images/Incline dumbell curl.jpeg" alt="Long Head">
+        <p>The incline dumbell curl. Go slow and controlled</p>
+        <img src="Images/Preacher curl.webp" alt="Short Head">
+        <p>The preacher curl. Dont go to heavy focus on the stretch</p>
+      </div>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
